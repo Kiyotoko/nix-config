@@ -23,6 +23,7 @@
 
     tau-lang.url = "github:tau-lang/tau";
     ochtendzon.url = "github:tau-lang/ochtendzon";
+    vscode-tau.url = "github:tau-lang/vscode-tau";
   };
 
   outputs =

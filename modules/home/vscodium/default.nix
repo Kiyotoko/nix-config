@@ -1,8 +1,12 @@
 {
   pkgs,
   lib,
+  inputs,
   ...
 }:
+let
+  vscode-tau = inputs.vscode-tau.packages.${pkgs.stdenv.hostPlatform.system};
+in
 {
   programs.vscodium = {
     enable = true;
@@ -22,6 +26,7 @@
         ziglang.vscode-zig
         rust-lang.rust-analyzer
         oracle.oracle-java
+        vscode-tau.default
       ];
 
       userSettings = lib.importJSON ./settings.json;
