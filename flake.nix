@@ -77,13 +77,19 @@
     {
       nixosConfigurations."earth" = nixpkgs.lib.nixosSystem {
         specialArgs = {
-          inherit inputs user description;
+          inherit
+            inputs
+            user
+            description
+            lib-flake
+            ;
         };
         modules = [
           nixos-hardware.nixosModules.framework-amd-ai-300-series
           ./nixos/earth/configuration.nix
           ./modules/nixos/docker
-          ./modules/nixos/hyprland
+          #./modules/nixos/hyprland
+          ./modules/nixos/niri
           ./modules/nixos/pipewire
           ./modules/nixos/printing
           ./modules/nixos/steam
@@ -151,7 +157,8 @@
           ./modules/home/fastfetch
           ./modules/home/git
           ./modules/home/helix
-          ./modules/home/hyprland
+          # ./modules/home/hyprland
+          ./modules/home/niri
           ./modules/home/iamb
           ./modules/home/librewolf
           ./modules/home/mpd
