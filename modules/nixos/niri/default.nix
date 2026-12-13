@@ -20,6 +20,18 @@ in
       package = cfg.package;
     };
 
+    xdg.portal = {
+      enable = true;
+      extraPortals = [
+        pkgs.xdg-desktop-portal-gtk
+        pkgs.xdg-desktop-portal-xapp
+        pkgs.xdg-desktop-portal-wlr
+      ];
+    };
+
+    services.displayManager.ly.enable = true;
+    services.displayManager.defaultSession = "niri";
+
     # Enable Ozone Wayland support
     # https://nixos.wiki/wiki/Wayland
     environment.sessionVariables = {
