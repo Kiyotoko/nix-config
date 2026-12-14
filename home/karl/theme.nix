@@ -23,6 +23,7 @@ in
       XCURSOR_SIZE = "24";
     };
     pointerCursor = {
+      enable = true;
       package = cursorPackage;
       name = cursorTheme;
       size = 24;

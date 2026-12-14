@@ -18,6 +18,7 @@
         # Add additional package names here
         "obsidian"
         "discord"
+        "discord-unwrapped"
       ];
     permittedInsecurePackages = [
       "librewolf-bin-152.0-1"
